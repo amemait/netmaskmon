@@ -19,16 +19,15 @@ NetmaskMon is a planned, independently designed systems, network, application an
 
 ## Technology choices
 
-| Layer              | Selection                                              |
-|--------------------|--------------------------------------------------------|
-| Server and Agents  | Python 3.11+                                           |
-| Web                | Apache 2.4+, PHP 8.3+, PHP-FPM, JavaScript             |
-| Storage            | MariaDB 10.11+, InnoDB                                 |
-| Graphics and icons | Apache ECharts and Font Awesome Free, locally hosted   |
-| Agent protocol     | Versioned HTTPS REST / JSON                            |
-| Configuration      | TOML bootstrap and centrally managed MariaDB policies  |
-| Deployment         | Native Linux, systemd, initially Rocky Linux 9/10 and  |
-|                    | compatible RHEL systems; Debian/Ubuntu where practical |
+| Layer | Selection |
+|---|---|
+| Server and Agents | Python 3.11+ |
+| Web | Apache 2.4+, PHP 8.3+, PHP-FPM, JavaScript |
+| Storage | MariaDB 10.11+, InnoDB |
+| Graphics and icons | Apache ECharts and Font Awesome Free, locally hosted |
+| Agent protocol | Versioned HTTPS REST / JSON |
+| Configuration | TOML bootstrap and centrally managed MariaDB policies |
+| Deployment | Native Linux, systemd, initially Rocky Linux 9/10 and compatible RHEL systems; Debian/Ubuntu where practical |
 
 Agents and Collectors do not require MariaDB, PHP or Apache. Only the logical Central Server retains authoritative monitoring history. Prometheus, Loki and Grafana integrations are optional future work rather than requirements to run NetmaskMon.
 
